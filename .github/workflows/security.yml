@@ -58,7 +58,7 @@ jobs:
         working-directory: Front-end
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v6
         with:
           node-version: "22"
       # `--audit-level=high` on purpose: audits all frontend dependencies
